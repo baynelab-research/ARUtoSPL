@@ -1,0 +1,44 @@
+# R session and local files
+.Rhistory
+.RData
+.Rproj.user/
+*.RData
+*.Rda
+*.rds
+
+# Raw and intermediate audio
+*.wav
+*.WAV
+*.aac
+*.AAC
+*.mp3
+*.flac
+*.aup3
+
+# Archives and binaries
+*.zip
+*.tar
+*.tar.gz
+*.exe
+*.lnk
+
+# Sound level meter proprietary/export artefacts
+*.SES
+*.ndx
+*.orig_SES
+
+# Generated output folders from working directory
+/out_m/
+/out_u/
+/out_calibration*/
+/out_multivariate*/
+/out_*/
+/*_log
+*log
+
+# OS and removable media clutter
+.DS_Store
+._*
+.Trashes/
+.Spotlight-V100/
+System Volume Information/
